@@ -18,7 +18,7 @@
 
 <h2><code>$ gh stats</code></h2>
 
-<img src="assets/stats.svg" width="840" alt="35 public repositories, 28 excluding forks. TypeScript leads with 11 projects, followed by JavaScript with 6.">
+<img src="assets/stats.svg" width="840" alt="Public repository count and primary languages of non-fork repositories, updated daily.">
 
 <h2><code>$ connect</code></h2>
 
