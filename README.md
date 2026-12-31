@@ -1,45 +1,27 @@
-<h5 align="left"> Hello there, I'm Daniel Marques <img src="https://github.com/daniell5g/daniell5g/blob/ba994ce71a30e0f1e0a28e76753c6da9e822af89/images/waving_hand.gif" width="20px"></h5>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="840" alt="Daniel Marques · Software Engineer"></picture>
 
-<p>I am a Full Stack developer, but my specialization is mobile app development with React Native. </p>
+<p align="center"><samp>Mobile · Frontend · Backend</samp></p>
 
-## Minhas Skills
+<p align="center"><a href="https://www.linkedin.com/in/danmarquesdev"><img src="assets/linkedin.svg" alt="LinkedIn"></a> <a href="mailto:daniel.silva.city@gmail.com"><img src="assets/email.svg" alt="Email"></a> <a href="https://github.com/daniell5g/HoraDePausar"><img src="assets/hora-de-pausar.svg" alt="Hora de Pausar"></a></p>
 
-**Languages and Frameworks**
+<h2><code>$ whoami</code></h2>
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-![Typescript](https://img.shields.io/badge/-Typescript-333333?style=flat&logo=Typescript)
-![Flutter](https://img.shields.io/badge/-Flutter-333333?style=flat&logo=Flutter)
-![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
-![React Native](https://img.shields.io/badge/-React%20Native-333333?style=flat&logo=react)
-![Next.JS](https://img.shields.io/badge/-Next.JS-333333?style=flat&logo=Next.js)
-![NestJS](https://img.shields.io/badge/-NestJS-333333?style=flat&logo=nestjs)
-![GoLang](https://img.shields.io/badge/-GoLang-333333?style=flat&logo=go)
+<img src="assets/terminal.svg" width="840" alt="Daniel Marques, software engineer. Mobile with React Native and Expo, frontend with React and Next.js, backend with Node.js, Python and Go.">
 
-**Utilidades**
+<p>I’m Daniel, a <strong>software engineer</strong> with over eight years of experience across mobile, frontend and backend development.</p>
 
-![Hoppscotch](https://img.shields.io/badge/-Hoppscotch-333333?style=flat&logo=hoppscotch)
-![Postman](https://img.shields.io/badge/-Postman-333333?style=flat&logo=postman)
+<p>I care about accessibility, performance and writing code that’s easy for others to understand and maintain.</p>
 
-**DevOps**
+<h2><code>$ cat stack.yaml</code></h2>
 
-![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-![Bitbucket](https://img.shields.io/badge/-Bitbucket-333333?style=flat&logo=bitbucket)
-![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=docker)
+<table><thead><tr><th colspan="2" align="left"><code>daniel@dm:~$ cat stack.yaml</code></th></tr></thead><tbody><tr><td width="50%" valign="top"><code>├─ mobile:</code><br><br><img src="assets/react-native.svg" alt="React Native"> <img src="assets/expo.svg" alt="Expo"> <img src="assets/kotlin.svg" alt="Kotlin"> <img src="assets/swift.svg" alt="Swift"></td><td width="50%" valign="top"><code>├─ frontend:</code><br><br><img src="assets/react.svg" alt="React"> <img src="assets/next.js.svg" alt="Next.js"> <img src="assets/typescript.svg" alt="TypeScript"> <img src="assets/tailwind-css.svg" alt="Tailwind CSS"></td></tr><tr><td width="50%" valign="top"><code>├─ backend:</code><br><br><img src="assets/node.js.svg" alt="Node.js"> <img src="assets/express.svg" alt="Express"> <img src="assets/python.svg" alt="Python"> <img src="assets/go.svg" alt="Go"></td><td width="50%" valign="top"><code>├─ data:</code><br><br><img src="assets/postgresql.svg" alt="PostgreSQL"> <img src="assets/sqlite.svg" alt="SQLite"> <img src="assets/firebase.svg" alt="Firebase"> <img src="assets/firebird.svg" alt="Firebird"></td></tr><tr><td width="50%" valign="top"><code>├─ quality:</code><br><br><img src="assets/jest.svg" alt="Jest"> <img src="assets/maestro.svg" alt="Maestro"> <img src="assets/crashlytics.svg" alt="Crashlytics"> <img src="assets/sentry.svg" alt="Sentry"></td><td width="50%" valign="top"><code>├─ delivery:</code><br><br><img src="assets/github-actions.svg" alt="GitHub Actions"> <img src="assets/fastlane.svg" alt="Fastlane"> <img src="assets/docker.svg" alt="Docker"> <img src="assets/eas.svg" alt="EAS"></td></tr></tbody></table>
 
-**Ferramentas de desenvolvimento**
+<h2><code>$ gh stats</code></h2>
 
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code)
-![Android Studio](https://img.shields.io/badge/-Android%20Studio-333333?style=flat&logo=android-studio)
-![Xcode](https://img.shields.io/badge/-Xcode-333333?style=flat&logo=xcode)
+<img src="assets/stats.svg" width="840" alt="35 public repositories, 28 excluding forks. TypeScript leads with 11 projects, followed by JavaScript with 6.">
 
-<p align="left">
-  Contacts me at:
-</p>
+<h2><code>$ connect</code></h2>
 
-<p align="left">
-  <a href="mailto:daniel.silva.city@gmail.com" title="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=daniel.silva.city@gmail.com" alt="Gmail"/></a>
-  <a href="http://linkedin.com/in/danmarquesdev" target="_blank" title="LinkedIn">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" alt="LinkedIn"/></a>
-</p>
+<p>What are you building? Tell me about it on <a href="https://www.linkedin.com/in/danmarquesdev">LinkedIn</a> or <a href="mailto:daniel.silva.city@gmail.com">send me an email</a>.</p>
+
+<p align="center"><sub><code>daniel@dm ~ $ exit 0</code></sub></p>
